@@ -14,7 +14,7 @@ function App() {
       const parsedData = JSON.parse(inputData);
       
       // IMPORTANT: Change this to your live Render backend URL before deploying to Vercel!
-      const res = await fetch('http://localhost:3000/bfhl', {
+      const res = await fetch('https://srm-bfhl-challenge-9bb3.onrender.com/bfhl', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ data: parsedData })
